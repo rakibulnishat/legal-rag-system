@@ -1,0 +1,61 @@
+FORMAL NOTICE OF TERMINATION AND NON-COMPETE ENFORCEMENT
+
+DATE: April 3, 2024
+
+TO: Dr. Elaine Voss
+    Former Director of Research & Development
+    7 Birchwood Lane, Apt 4B
+    Manhattan, NY 10023
+
+FROM: Meridian BioSolutions Inc.
+      Legal Department
+      555 Fifth Avenue, Suite 2200
+      New York, NY 10017
+
+RE: Termination of Employment and Enforcement of Restrictive Covenants
+
+Dear Dr. Voss,
+
+This notice is issued pursuant to your Employment Agreement dated November 15, 2019 ("Employment Agreement") and the Confidentiality, Non-Solicitation, and Non-Competition Agreement dated November 15, 2019 ("Restrictive Covenant Agreement"), both of which you executed upon joining Meridian BioSolutions Inc. ("Meridian").
+
+1. TERMINATION OF EMPLOYMENT
+Your employment with Meridian was terminated for cause effective March 29, 2024, following the conclusion of an internal investigation. The investigation determined that between January 2024 and March 2024, you accessed and copied proprietary research files relating to Meridian's Project Helios compound pipeline without authorisation, in violation of Section 4.1 of your Employment Agreement and the Meridian Data Security Policy (revised January 2022).
+
+2. RESTRICTIVE COVENANTS IN EFFECT
+The following provisions of your Restrictive Covenant Agreement remain in full force and effect following termination:
+
+Section 3.1 - Non-Competition: For a period of 24 months following termination, you are prohibited from engaging in any capacity with any entity that directly competes with Meridian's core business in the pharmaceutical and biotech research sector within the United States and Canada.
+
+Section 3.2 - Non-Solicitation of Employees: For a period of 18 months following termination, you are prohibited from soliciting, recruiting, or hiring any current Meridian employee.
+
+Section 3.3 - Non-Solicitation of Clients: For a period of 18 months following termination, you are prohibited from soliciting or engaging with any client or prospective client of Meridian with whom you had material contact during your employment.
+
+Section 4.2 - Confidentiality: The obligation to protect Meridian's confidential information and trade secrets is perpetual and survives termination.
+
+3. DEMAND FOR RETURN OF MATERIALS
+You are hereby required to return all Meridian property, including but not limited to:
+- All physical documents, files, and materials
+- All copies, digital or physical, of proprietary research data
+- All devices issued by Meridian
+
+Return must be completed no later than April 10, 2024. Failure to comply will be treated as further breach.
+
+4. IDENTIFIED BREACH — VIRALYTIX CONSULTING
+Meridian has become aware that you have entered into a consulting arrangement with ViraLytix Consulting Group, a direct competitor operating in the antiviral drug development segment, effective April 1, 2024. This arrangement constitutes a direct violation of Section 3.1 of your Restrictive Covenant Agreement.
+
+Meridian demands that you:
+(a) Immediately cease and desist all activities with ViraLytix Consulting Group;
+(b) Confirm in writing by April 10, 2024 that you have done so.
+
+5. LEGAL CONSEQUENCES
+Failure to comply with this notice will result in Meridian pursuing all available legal remedies, including but not limited to injunctive relief, damages, and recovery of legal costs.
+
+This notice does not constitute a waiver of any rights or remedies available to Meridian.
+
+Sincerely,
+
+Patricia Huang
+General Counsel
+Meridian BioSolutions Inc.
+
+cc: Pearson Specter Litt LLP (External Counsel)

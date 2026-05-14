@@ -1,0 +1,60 @@
+SUPERIOR COURT OF THE STATE
+COUNTY OF NEW YORK
+
+Case No. 2024-CV-00892
+
+HARTWELL INDUSTRIES LLC,
+    Plaintiff,
+
+v.
+
+NEXGEN LOGISTICS PARTNERS INC.,
+    Defendant.
+
+CASE SUMMARY AND SUPPORTING DOCUMENTS
+
+DATE OF FILING: March 14, 2024
+
+PARTIES:
+Plaintiff: Hartwell Industries LLC, a Delaware corporation, headquartered at 842 Commerce Drive, New York, NY 10001. Represented by counsel at Pearson Specter Litt LLP.
+Defendant: NexGen Logistics Partners Inc., a New York corporation, headquartered at 1600 Harbor Boulevard, Brooklyn, NY 11201.
+
+BACKGROUND:
+On or about June 1, 2023, Hartwell Industries LLC ("Hartwell") entered into a Master Services Agreement ("the Agreement") with NexGen Logistics Partners Inc. ("NexGen") for the provision of third-party logistics and warehousing services. The Agreement was signed by CEO Marcus Hartwell on behalf of Hartwell, and by Operations Director Sandra Lim on behalf of NexGen.
+
+BREACH OF CONTRACT ALLEGATIONS:
+Hartwell alleges that NexGen materially breached the Agreement on the following grounds:
+
+1. LATE DELIVERIES: Between September 2023 and January 2024, NexGen failed to deliver 47 out of 83 scheduled shipments within the contractually agreed 48-hour window, resulting in customer penalties of $312,000 imposed on Hartwell.
+
+2. INVENTORY SHORTFALL: NexGen's January 2024 warehouse audit revealed a discrepancy of 1,840 units of Hartwell's SKU-7741 product line, valued at approximately $184,000.
+
+3. FAILURE TO REPORT: Clause 8.2 of the Agreement requires NexGen to report any inventory discrepancy exceeding 50 units within 24 hours. NexGen failed to issue any report regarding the SKU-7741 shortfall.
+
+DAMAGES CLAIMED:
+Total damages sought: $624,500 comprising:
+- Customer penalty reimbursement: $312,000
+- Lost inventory value: $184,000
+- Business disruption losses: $128,500
+
+KEY DATES:
+- June 1, 2023: Master Services Agreement executed
+- September 15, 2023: First documented late delivery
+- January 8, 2024: Inventory audit conducted
+- January 22, 2024: Hartwell issued formal Notice of Breach to NexGen
+- February 10, 2024: NexGen's response disputing liability
+- March 14, 2024: Complaint filed
+
+NOTICE OF BREACH (January 22, 2024):
+Hartwell issued written notice to NexGen on January 22, 2024 citing violations of Clauses 4.1 (delivery timelines), 6.3 (inventory accuracy), and 8.2 (mandatory reporting). NexGen was given 30 days to cure the breach per Clause 15.1 of the Agreement.
+
+DEFENDANT'S POSITION:
+NexGen disputes liability, claiming that delivery delays were caused by force majeure events including a port strike in September 2023 and extreme weather in December 2023. NexGen further claims the inventory discrepancy is under investigation and may be attributable to Hartwell's own receiving department errors.
+
+EVIDENCE ON FILE:
+- Signed Master Services Agreement (June 1, 2023)
+- Delivery logs September 2023 - January 2024
+- January 2024 warehouse audit report
+- Notice of Breach letter (January 22, 2024)
+- NexGen response letter (February 10, 2024)
+- Customer penalty invoices (12 invoices, total $312,000)
